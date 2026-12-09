@@ -1,20 +1,20 @@
 {
-  "name": "cloup",
-  "package": "cloup",
-  "version": "1.0.0",
-  "title": "مكتبة cloup — مكتبة cloup للغة APL للغة APL",
-  "description": "مكتبة cloup للغة APL. كلمات عربية للغة APL تلف حزمة cloup.",
-  "entry": "cloup_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cloup"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cloup"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cloup"
+ "name": "cloup",
+ "package": "cloup",
+ "version": "1.0.0",
+ "title": "مكتبة cloup للغة APL",
+ "description": "مكتبة cloup للغة APL. كلمات عربية للغة APL تلف حزمة cloup.",
+ "entry": "cloup_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cloup"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cloup"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cloup"
 }
